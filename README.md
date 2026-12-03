@@ -1,4 +1,4 @@
-# Amal Raj C | Developer Portfolio
+# Amal Raj C | Developer Portfolio      https://amalraj2005c.github.io/Amal-Raj-Portfolio/
 
 Welcome to my personal portfolio! I am an **Electronics and Communication Engineering Graduate (2026)** and **Python Full Stack Developer**, passionate about building responsive web applications and exploring IoT and Embedded Systems.
 
